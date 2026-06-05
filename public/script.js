@@ -6,7 +6,7 @@ let canvas = document.getElementById("logo"),
 const cityInput = document.getElementById("city-input");
 const searchBtn = document.getElementById("search-btn");
 const weatherInfo = document.getElementById("weather-info");
-const apiKey = "0dab654746534f708fc202530260306";
+const apiKey = "7ef365e743074d86954174419260506";
 
 //Draw the Logo
 theGradient.addColorStop(0, "#f00")
